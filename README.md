@@ -133,6 +133,48 @@ npx impeccable install
 npx impeccable detect src/
 ```
 
+### Make interfaces feel better
+**[jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better)** · ⭐ 4 mil
+
+Os detalhes pequenos que fazem uma interface parecer caprichada: sombras, bordas, raio de canto, números alinhados, ícones, estados de hover e microanimações. Tem um modo de revisão rápida e um completo.
+
+```bash
+npx skills add jakubkrehel/make-interfaces-feel-better -g -a claude-code
+```
+
+**Prompt de uso:** `Use a make-interfaces-feel-better e revise esta tela: está com cara de inacabada.`
+
+### UIZZE
+**[uizze/uizze](https://github.com/uizze/uizze)** · ⭐ 160
+
+Cinco skills que usam mais de 800 mil telas reais de sites e apps iOS como referência: `anti-ui-slop` (dá direção a rascunhos genéricos e faz a checagem final), `ui-design`, `image-to-ui` (transforma um print ou mockup em código igual e compara), `ui-radar` (procura telas parecidas para tirar uma dúvida de design) e `uizze-ui`. As duas últimas consultam o site uizze.com.
+
+```bash
+npx skills@latest add uizze/uizze
+```
+
+**Prompt de uso:** `Use a image-to-ui e recrie esta tela do print em HTML, igual ao original.`
+
+### ThinkUI
+**[Dionisselami/thinkui](https://github.com/Dionisselami/thinkui)** · ⭐ 1
+
+Referências de interface por MCP: telas, fluxos, componentes, fontes e ícones animados de produtos reais, para o Claude decidir com base em exemplo e não inventar. **Precisa de conta e chave** em thinkui.xyz.
+
+```bash
+npx skills add https://thinkui.xyz --skill thinkui -y
+npx skills add Dionisselami/thinkui --skill thinkui-anti-slop -y
+claude mcp add --transport http thinkui https://thinkui.xyz/mcp
+```
+
+O último comando liga o servidor MCP. Siga o README deles para colocar a sua chave.
+
+### Diretrizes de design da Vercel
+Dentro de **[vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)** tem a `web-design-guidelines`: uma lista de regras de acessibilidade, formulário, foco, tipografia e performance que o Claude usa para revisar uma página. Funciona sem internet.
+
+```bash
+npx skills add vercel-labs/agent-skills --skill web-design-guidelines -g -a claude-code
+```
+
 ---
 
 ## Coleções oficiais
@@ -296,6 +338,8 @@ tabela com o que foi instalado, o que falhou e o que falta (Node, Python, ffmpeg
 - Nutlope/hallmark
 - emilkowalski/skills
 - pbakaus/impeccable
+- jakubkrehel/make-interfaces-feel-better
+- uizze/uizze
 - obra/superpowers
 - vercel-labs/agent-skills
 - remotion-dev/skills
