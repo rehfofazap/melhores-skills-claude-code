@@ -64,7 +64,7 @@ Se você quer só o essencial, instale estas cinco:
 ## Design e interface
 
 ### taste-skill
-**[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** · ⭐ 123 mil
+**[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** · ⭐ 124 mil
 
 Ensina o Claude a fazer sites com direção de arte de verdade: texto com voz própria, uma ideia por tela, fotos reais, animação de entrada no topo e uma checagem no navegador antes de entregar. Serve para landing page, site de empresa, loja, cafeteria, SaaS. Precisa de Node 22+ e Chrome ou Edge.
 
@@ -101,7 +101,7 @@ uipro init --ai claude --global
 **Prompt de uso:** `/ui-ux-pro-max monte o design system de um painel de clínica de estética.`
 
 ### Hallmark
-**[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** · ⭐ 63 mil
+**[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** · ⭐ 64 mil
 
 Contra o "visual de IA": 50 temas com imagem de referência, 21 estruturas de página e um verificador que aponta os vícios comuns (gradiente roxo, tudo centralizado, cards iguais). Só entra sozinha em páginas novas; em sites existentes, chame pelo nome.
 
@@ -112,7 +112,7 @@ Baixe https://github.com/Nutlope/hallmark e copie a pasta skills/hallmark para ~
 **Uso:** `/hallmark site de portfólio para fotógrafa`, `/hallmark redesign ./site`, `/hallmark audit ./site`.
 
 ### Emil Kowalski
-**[emilkowalski/skill](https://github.com/emilkowalski/skill)** · ⭐ 61 mil
+**[emilkowalski/skills](https://github.com/emilkowalski/skills)** · ⭐ 62 mil
 
 Skills do criador do Sonner e do Vaul: decidir se algo deve animar, qual curva e duração usar, gestos de arrastar, revisão de animações e acabamento de componentes.
 
@@ -124,7 +124,7 @@ Skills do criador do Sonner e do Vaul: decidir se algo deve animar, qual curva e
 ou `npx skills@latest add emilkowalski/skills`
 
 ### Impeccable
-**[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · ⭐ 119 mil
+**[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · ⭐ 120 mil
 
 Vocabulário de design para o agente: comandos para polir, deixar mais ousado, criticar e auditar uma interface. Também tem um detector de "AI slop" que roda numa pasta ou numa URL.
 
@@ -138,7 +138,7 @@ npx impeccable detect src/
 ## Coleções oficiais
 
 ### anthropics/skills
-**[anthropics/skills](https://github.com/anthropics/skills)** · ⭐ 202 mil
+**[anthropics/skills](https://github.com/anthropics/skills)** · ⭐ 203 mil
 
 O repositório oficial da Anthropic. Traz as skills que o próprio Claude usa para criar e editar **Word (docx), Excel (xlsx), PowerPoint (pptx) e PDF**, mais skills de arte com código, design de canvas, testes de web app, criação de servidores MCP e o **skill-creator**, que ajuda a criar as suas.
 
@@ -151,7 +151,7 @@ O repositório oficial da Anthropic. Traz as skills que o próprio Claude usa pa
 **Prompt de uso:** `Use a skill de PDF para extrair os campos do formulário em ./contrato.pdf.`
 
 ### Plugins oficiais do Claude Code
-**[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** · ⭐ 48 mil
+**[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** · ⭐ 49 mil
 
 Diretório de plugins revisados pela Anthropic. Já vem configurado no Claude Code: abra `/plugin` e vá em **Discover**.
 
@@ -160,7 +160,7 @@ Diretório de plugins revisados pela Anthropic. Já vem configurado no Claude Co
 ```
 
 ### Claude Code
-**[anthropics/claude-code](https://github.com/anthropics/claude-code)** · ⭐ 157 mil
+**[anthropics/claude-code](https://github.com/anthropics/claude-code)** · ⭐ 158 mil
 
 O próprio Claude Code. Não é uma skill, é a ferramenta onde todas elas rodam. O repositório tem plugins de exemplo e é onde se abrem bugs.
 
@@ -216,7 +216,7 @@ npx skills remove nome          # remover
 ## Método de trabalho
 
 ### Superpowers
-**[obra/superpowers](https://github.com/obra/superpowers)** · ⭐ 330 mil
+**[obra/superpowers](https://github.com/obra/superpowers)** · ⭐ 331 mil
 
 A coleção mais usada. Muda o jeito do Claude trabalhar: primeiro conversa e planeja, depois escreve testes, implementa em passos pequenos e revisa. Ótimo para projetos grandes, onde sair codando direto dá problema.
 
