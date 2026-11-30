@@ -1,0 +1,23 @@
+name: 🐞 algo está errado
+description: comando que não funciona, link quebrado, explicação errada...
+labels: [bug]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: qual skill?
+      placeholder: "taste-skill"
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: o que aconteceu?
+      placeholder: rodei o comando de instalação e deu erro...
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: sistema
+      placeholder: "windows / macos / linux"

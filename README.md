@@ -1,6 +1,31 @@
-# As melhores skills para o Claude Code
+<div align="center">
 
-Uma lista curta e testada das coleções de skills que valem a pena instalar no [Claude Code](https://github.com/anthropics/claude-code), com o que cada uma faz e como colocar para funcionar.
+<img src="docs/icon.svg" width="96" alt="Melhores skills para o Claude Code" />
+
+# Melhores skills para o Claude Code
+
+As coleções de skills que valem a pena instalar no [Claude Code](https://github.com/anthropics/claude-code).<br>
+O que cada uma faz, o comando pra instalar e um prompt pronto pra colar.
+
+<br>
+
+[![Stars](https://img.shields.io/github/stars/rehfofazap/melhores-skills-claude-code?style=for-the-badge&color=FEE75C&label=STARS)](https://github.com/rehfofazap/melhores-skills-claude-code/stargazers)
+&nbsp;
+[![Skills](https://img.shields.io/badge/COLE%C3%87%C3%95ES-18-d97757?style=for-the-badge)](#sumário)
+&nbsp;
+[![Atualiza](https://img.shields.io/github/actions/workflow/status/rehfofazap/melhores-skills-claude-code/atualizar.yml?style=for-the-badge&label=ATUALIZA%20TODA%20SEGUNDA)](.github/workflows/atualizar.yml)
+&nbsp;
+[![Licença](https://img.shields.io/badge/LICEN%C3%87A-MIT-a3acbd?style=for-the-badge)](LICENSE)
+
+<br>
+
+### [⚡ Kit recomendado](#comece-por-aqui-o-kit-recomendado) &nbsp;•&nbsp; [📦 Instalar tudo](#instalar-tudo-de-uma-vez) &nbsp;•&nbsp; [💡 Sugerir skill](https://github.com/rehfofazap/melhores-skills-claude-code/issues/new/choose) &nbsp;•&nbsp; [🇺🇸 English](README.en.md)
+
+<sub>Comandos tirados do README oficial de cada skill • Estrelas atualizadas sozinhas toda segunda</sub>
+
+</div>
+
+<br>
 
 > **O que é uma skill?** É uma pasta com instruções (um `SKILL.md`), referências e às vezes scripts. O Claude Code carrega a skill sozinho quando o pedido combina com ela, ou quando você chama pelo nome com `/nome-da-skill`. Elas ficam em `~/.claude/skills/` (todas as pastas de projeto) ou em `.claude/skills/` (só aquele projeto).
 
@@ -358,4 +383,4 @@ Os de nicho (NVIDIA e Shorts) ficaram de fora de propósito: instale só se for 
 
 ---
 
-Feito por [@rehfofazap](https://github.com/rehfofazap). Sugestões são bem-vindas: abra uma issue.
+Feito por [@rehfofazap](https://github.com/rehfofazap). Quer ajudar? Veja o [CONTRIBUTING](CONTRIBUTING.md). Licença [MIT](LICENSE): cada skill listada tem a licença de quem fez.

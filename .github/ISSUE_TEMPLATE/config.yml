@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 skill perigosa ou falha de segurança
+    url: https://github.com/rehfofazap/melhores-skills-claude-code/security/advisories/new
+    about: manda por aqui (privado), não abre issue pública
+  - name: 🧩 problema dentro de uma skill
+    url: https://github.com/rehfofazap/melhores-skills-claude-code#sumário
+    about: bug no código de uma skill vai pro repositório de quem fez

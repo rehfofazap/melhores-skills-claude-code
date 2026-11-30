@@ -1,0 +1,17 @@
+name: 💡 sugerir skill
+description: uma skill ou coleção que deveria estar na lista
+labels: [sugestão]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: link do repositório
+      placeholder: "https://github.com/dono/repo"
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: o que ela faz e pra que você usa?
+    validations:
+      required: true

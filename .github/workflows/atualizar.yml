@@ -23,10 +23,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Salvar se mudou
         run: |
-          if git diff --quiet README.md; then echo "Nada mudou."; exit 0; fi
+          if git diff --quiet README.md README.en.md; then echo "Nada mudou."; exit 0; fi
           git config user.name "rehfofazap"
           git config user.email "rehfofazap@users.noreply.github.com"
-          git add README.md
+          git add README.md README.en.md
           git commit -m "Atualiza estrelas da lista"
           git push
       - name: Abrir issue se algum repositório mudou
